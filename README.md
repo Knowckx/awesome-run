@@ -44,6 +44,7 @@
 - **大幅削减配额**：2025年永久居民目标下调至 **39.5万**（原定50万）。
 - **工签收紧**：毕业工签 (PGWP) 更难拿，部分专业不再符合资格；配偶工签限制增多。
 - **临时居民上限**：首次设立临时居民（留学/工签）上限，意在减少总人数。
+- **EE CRS 评分改制（2026-11-03 生效）**：取消旧版 LMIA 50–200 分加分，CRS 总分上限调整至 1,270 分，新增按 [IRCC 官方高薪职业 NOC 清单](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/high-wage.html) 择高加分机制（见 [IRCC CRS 官方评分表](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html)）。
 
 #### 3. 🇬🇧 英国：门槛大涨
 - **工签年薪门槛暴涨**：2024/2025周期，`Skilled Worker Visa` 的基础门槛涨至 **£38,700**（较之前大幅上涨）。
@@ -65,6 +66,7 @@
 *   **J-Find (未来创造人才)**：
     *   **全球Top 100大学**毕业生（如清北复交浙科中等），毕业5年内，可直接申请**2年签证**去日本找工作/创业，无需Offer。
 *   **普通工签**：最大门槛是日语，大部分岗位至少要有日语N2的水平。日本的工作机会多，对只有本科学历甚至大专的普通程序员依然非常友好，几乎没有配额限制
+*   **经营管理签证大幅收紧（2025-10-16 施行）**：废止“500 万日元或雇 2 人”旧标准，新申请须同时满足 **3,000 万日元**事业规模、至少雇佣 **1 名合资格常勤职员**、日语 B2 相当、相关硕博或 3 年管理经验、独立办公场所及持牌专家评估（见 [日本入管厅 ISA 官方修订说明](https://www.moj.go.jp/isa/applications/resources/10_00237.html)）。
 
 #### 6. 🇸🇬 新加坡 (精英化)
 - **EP 门槛提高**：2025年1月起，EP最低月薪门槛涨至 **$5,600**（金融业 $6,200）
@@ -104,6 +106,7 @@
 
 - [移民数据 YiminShuju](https://yiminshuju.com/)：提供美国签证排期、加拿大 EE 抽签记录及部分移民相关数据工具。
 - [visa-bulletin-cn](https://github.com/xjokerabab/visa-bulletin-cn)：美国 Visa Bulletin 的中文结构化 JSON 数据。
+- [跨海路书 Abroad Library](https://abroadlibrary.com/tools/)：免登录纯静态中文政策对照与本地计算工具（覆盖加拿大 EE 1270 CRS/CLB、日本高度人才、澳洲 EOI、西班牙资金门槛及官方 OPI 统计）。
 
 # English
 
